@@ -16,7 +16,7 @@ Plain static site (HTML + CSS, no build step) for the MobiSora Apps developer ac
    `grep -rl mobisora-apps.vercel.app . | xargs sed -i "s#mobisora-apps\.vercel\.app#YOURDOMAIN#g"`
 2. **Contact email.** The site shows `support.mobisora@gmail.com` (privacy, terms, about pages and structured data).
 3. **app-ads.txt.** AdMob wants `/app-ads.txt` on the developer website set in Play Console. Copy the line from AdMob › Apps › app-ads.txt into a file named `app-ads.txt` here.
-4. **The app.** Point `PRIVACY_URL`, `TERMS_URL` and `SUPPORT_EMAIL` in `app/src/main/java/com/arshad/statussplitter/core/util/Intents.kt` at this site.
+4. **The app.** Point `PRIVACY_URL`, `TERMS_URL` and `SUPPORT_EMAIL` in `app/src/main/java/com/mobisora/statussplitter/core/util/Intents.kt` at this site.
 
 ## After going live
 - Set the website in Play Console › Store settings (developer page) and in the app's store listing contact details.
