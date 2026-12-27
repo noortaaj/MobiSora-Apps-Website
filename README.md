@@ -5,7 +5,7 @@ Plain static site (HTML + CSS, no build step) for the MobiSora Apps developer ac
 | Page | Path |
 |---|---|
 | Home (all apps) | `/` |
-| Status Splitter landing page | `/apps/status-splitter/` |
+| WhatSaga Status Splitter landing page | `/apps/status-splitter/` |
 | How-to guide (search traffic) | `/guides/split-long-video-for-status/` |
 | Privacy policy (use this URL in Play Console) | `/apps/status-splitter/privacy/` |
 | Terms of use | `/apps/status-splitter/terms/` |
